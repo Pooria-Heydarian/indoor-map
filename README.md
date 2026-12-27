@@ -12,3 +12,7 @@ The Iran Mall and Opal Shopping Center demos are **unofficial**: redrawn in our 
 The Ava Platt demo is **unofficial** too: redrawn in our own style from the mall’s public floor maps and the architects’ published parking plan, without logos, and not affiliated with or endorsed by the mall. Its scale, parking bays, the layouts of levels −3 to −6 and 8, and the places of a few services are estimates.
 
 دموی آواپلت هم **غیررسمی** است و از روی نقشهٔ عمومی طبقات و پلان منتشرشدهٔ معمار بازکشیده شده است؛ مقیاس، جای پارک‌ها، چیدمان طبقه‌های منفی ۳ تا منفی ۶ و ۸ و جای چند واحد خدماتی تخمینی است.
+
+The Sana Shopping Center and Artemis Farmanieh demos are **unofficial** too: redrawn in our own style from the two malls’ public floor plans, without logos, and not affiliated with or endorsed by them. Scales, doors, table layouts and the places of a few shops and counters are estimates, and so is the layout of level 3 of Artemis.
+
+دموهای مرکز خرید سانا و آرتمیس فرمانیه هم **غیررسمی** هستند و از روی پلان‌های عمومی این دو مرکز بازکشیده شده‌اند؛ مقیاس، درها، چیدمان میزها، جای چند فروشگاه و کانتر و چیدمان طبقهٔ ۳ آرتمیس تخمینی است.
