@@ -1,6 +1,6 @@
-:HL["/indoor-map/_next/static/chunks/3yvxhbkjx4aoj.css","style"]
-:HL["https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css","style"]
+:HL["/indoor-map/_next/static/chunks/28ozjqy0v6qut.css","style"]
+:HC["/",""]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"venue","t":"d","k":"iran-mall","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"demo","h":96,"c":"$Q2"}]]
-0:{"b":"NkwHHdiwAsqDRoQyO4SuR","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"GQJ0K6yUJdLfIFI98OOw3","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
