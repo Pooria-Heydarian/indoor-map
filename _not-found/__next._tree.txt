@@ -1,4 +1,5 @@
-:HL["/indoor-map/_next/static/chunks/1y0w1_c7uk3sf.css","style"]
+:HL["/indoor-map/_next/static/chunks/3yvxhbkjx4aoj.css","style"]
+:HL["https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"MWCezGUmLqdb2PzChoHI_","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"NkwHHdiwAsqDRoQyO4SuR","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
