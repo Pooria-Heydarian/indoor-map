@@ -17,6 +17,6 @@ The Sana Shopping Center and Artemis Farmanieh demos are **unofficial** too: red
 
 دموهای مرکز خرید سانا و آرتمیس فرمانیه هم **غیررسمی** هستند و از روی پلان‌های عمومی این دو مرکز بازکشیده شده‌اند؛ مقیاس، درها، چیدمان میزها، جای چند فروشگاه و کانتر و چیدمان طبقهٔ ۳ آرتمیس تخمینی است.
 
-Logos of well-known brands mark their shops on the maps. The shapes come from Simple Icons (CC0) and Wikimedia Commons (files marked public domain); they are trademarks of their owners, who are not affiliated with this demo. The font is Estedad (SIL Open Font License).
+Shop logos only show where each shop is. They were collected from the malls’ own public websites; some brand marks come from Simple Icons (CC0) and Wikimedia Commons (files marked public domain). All logos are trademarks of their owners, who are not affiliated with this demo and have not endorsed it. If you own a logo and want it removed, please open an issue and it will be taken down. The font is Estedad (SIL Open Font License).
 
-لوگوی برندهای شناخته‌شده فقط برای نشان دادن جای مغازه‌هاست. شکل‌ها از Simple Icons و Wikimedia Commons آمده‌اند و علامت تجاری صاحبانشان هستند؛ این دمو وابسته به آن‌ها نیست. فونت: Estedad.
+لوگوی مغازه‌ها فقط برای نشان دادن جای آن‌هاست. لوگوها از سایت عمومی خود مال‌ها جمع شده‌اند و چند نشان هم از Simple Icons و Wikimedia Commons آمده است. همهٔ لوگوها علامت تجاری صاحبانشان هستند؛ این دمو وابسته به آن‌ها یا مورد تأیید آن‌ها نیست. اگر صاحب لوگویی هستید و می‌خواهید برداشته شود، یک Issue باز کنید تا حذفش کنیم. فونت: Estedad.
